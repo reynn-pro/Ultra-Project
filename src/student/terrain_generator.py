@@ -1,13 +1,8 @@
-"""Generate canonical terrain deterministically from specification and seed.
+"""Deterministic terrain generation: one builder class per topology (Strategy pattern).
 
-OOP used in this file:
-    - Abstraction : TerrainShape is an abstract class, buildFloor() has no body in it
-    - Inheritance : StraightPathShape, BentPathShape, BranchingTreeShape and
-                    GeneralShape are child classes of TerrainShape
-    - Composition : a TerrainShape "has-a" Board, and TerrainGenerator "has-a" shape
-    - Polymorphism: TerrainGenerator calls shape.buildFloor() and does not care
-                    which kind of shape it is
+Geometry only: no start, exit or entities are placed here.
 """
+
 import random
 from collections import deque
 
