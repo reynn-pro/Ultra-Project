@@ -1,13 +1,19 @@
 """TODO: generate canonical terrain deterministically from specification and seed."""
+<<<<<<< HEAD
 import random
 from src.api import Terrain, TerrainGenerationSpec,GenerationFailure,TerrainTopology
 
 DIRECTIONS = ((-1, 0), (1, 0), (0, -1), (0, 1))
+=======
+from src.api import Terrain, TerrainGenerationSpec
+
+>>>>>>> origin/feature/level-generator
 
 class TerrainGenerator:
     """Keep state local; identical inputs must also agree across fresh instances."""
 
     def __init__(self) -> None:
+<<<<<<< HEAD
         pass
 
     def generate_terrain(self, specification: TerrainGenerationSpec, seed: int) -> Terrain:
@@ -119,3 +125,10 @@ def _general_shape(rows, columns, count, rng):
         } - floor)
         floor.add(rng.choice(edge))
     return floor
+=======
+        raise NotImplementedError("TODO TerrainGenerator: implement constructor and generate_terrain")
+
+    def generate_terrain(self, specification: TerrainGenerationSpec, seed: int) -> Terrain:
+        # This workbench accepts only its documented public introductory family.
+        raise NotImplementedError("TODO TerrainGenerator.generate_terrain")
+>>>>>>> origin/feature/level-generator
