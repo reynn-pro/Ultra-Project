@@ -1,4 +1,4 @@
-this is the github last commit: """Generate canonical terrain deterministically from specification and seed.
+"""Generate canonical terrain deterministically from specification and seed.
 
 OOP used in this file:
     - Abstraction : TerrainShape is an abstract class, buildFloor() has no body in it
